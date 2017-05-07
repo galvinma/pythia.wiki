@@ -8,9 +8,8 @@
 
 ##### Example Commands ######
 
-* mkvirtualenv pythia -a /home/galvinma/Workspace/pythia/
+* mkvirtualenv pythia -a "directory path"
 * pip install -r /path/to/requirements.txt
-* To install psycog2: sudo apt install libpq-dev python-dev
 
 ### Postgres Integration ###
 
