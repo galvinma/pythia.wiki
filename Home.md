@@ -14,7 +14,6 @@
 ### Postgres Integration ###
 
 Fresh install for a linux user:
-- local_user_account is the current OS account.
 
 * sudo apt-get install postgresql postgresql-contrib
 * sudo service postgresql start
@@ -27,3 +26,5 @@ Fresh install for a linux user:
 * ALTER ROLE local_user_account WITH PASSWORD 'password';
 * ALTER ROLE local_user_account WITH SUPERUSER;
 * CREATE DATABASE pythia;
+
+local_user_account is the current OS account.
