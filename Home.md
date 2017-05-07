@@ -6,7 +6,7 @@
 
 * http://docs.python-guide.org/en/latest/dev/virtualenvs/
 
-##### Example Commands ######
+#### Example Commands #####
 
 * mkvirtualenv pythia -a "directory path"
 * pip install -r /path/to/requirements.txt
